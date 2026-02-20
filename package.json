@@ -1,0 +1,15 @@
+{
+  "name": "starter-block-theme",
+  "version": "1.0.0",
+  "description": "A minimal WordPress block theme boilerplate",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}
